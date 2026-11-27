@@ -126,8 +126,3 @@ I'm a **Flutter Developer** building production mobile apps for real-world busin
   <a href="mailto:eswaranr1429@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="#top">
-    <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2E3D0C,40:16200A,100:0A0A0B" alt="Back to top" />
-  </a>
-</p>
