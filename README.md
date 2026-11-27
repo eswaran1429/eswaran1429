@@ -1,11 +1,19 @@
 <!-- ============ HEADER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0A0A0B,60:16200A,100:2E3D0C&text=Eswaran%20R&fontColor=C6F432&fontSize=62&fontAlignY=36&desc=Flutter%20Developer%20%E2%80%A2%20Tamil%20Nadu%2C%20India&descAlignY=58&descSize=18&descAlign=50&animation=fadeIn" alt="Eswaran R — Flutter Developer" />
-</p>
-
+<!-- Every image is wrapped in a link: GitHub otherwise makes bare images open the raw image file. -->
+<a name="top"></a>
 <p align="center">
   <a href="https://eswaran.onrender.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=C6F432&center=true&vCenter=true&width=600&lines=I+ship+Flutter+apps+used+by+15K%2B+people;6+apps+live+on+the+stores;Real-time+%E2%80%A2+Payments+%E2%80%A2+Localization;From+first+screen+to+store+release" alt="Typing intro" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0A0A0B,60:16200A,100:2E3D0C&text=Eswaran%20R&fontColor=C6F432&fontSize=62&fontAlignY=36&desc=Flutter%20Developer%20%E2%80%A2%20Tamil%20Nadu%2C%20India&descAlignY=58&descSize=18&descAlign=50&animation=fadeIn" alt="Eswaran R — Flutter Developer" />
+  </a>
+</p>
+
+<!-- Typing line: lime on GitHub dark theme, dark olive on light theme (lime is unreadable on white). -->
+<p align="center">
+  <a href="https://eswaran.onrender.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=C6F432&center=true&vCenter=true&width=600&lines=I+ship+Flutter+apps+used+by+15K%2B+people;6+apps+live+on+the+stores;Real-time+%E2%80%A2+Payments+%E2%80%A2+Localization;From+first+screen+to+store+release" />
+      <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=4D7C0F&center=true&vCenter=true&width=600&lines=I+ship+Flutter+apps+used+by+15K%2B+people;6+apps+live+on+the+stores;Real-time+%E2%80%A2+Payments+%E2%80%A2+Localization;From+first+screen+to+store+release" alt="Typing intro" />
+    </picture>
   </a>
 </p>
 
@@ -17,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/eswaran-r-a85545235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/eswaran-r-a85545235/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0B?style=for-the-badge&logo=linkedin&logoColor=C6F432" alt="LinkedIn" /></a>
   <a href="mailto:eswaranr1429@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0B?style=for-the-badge&logo=gmail&logoColor=C6F432" alt="Email" /></a>
   <a href="#apps"><img src="https://img.shields.io/badge/6%20apps%20on%20Google%20Play-0A0A0B?style=for-the-badge&logo=googleplay&logoColor=C6F432" alt="6 apps on Google Play" /></a>
 </p>
@@ -26,9 +34,10 @@
 
 <!-- ============ NUMBERS ============ -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Experience-2%2B%20years-C6F432?style=flat-square&labelColor=1C1C1F" alt="2+ years" />
-  <img src="https://img.shields.io/badge/Store%20apps-6-C6F432?style=flat-square&labelColor=1C1C1F" alt="6 store apps" />
-  <img src="https://img.shields.io/badge/Downloads-15K%2B-C6F432?style=flat-square&labelColor=1C1C1F" alt="15K+ downloads" /></p>
+  <a href="#experience"><img src="https://img.shields.io/badge/Experience-2%2B%20years-C6F432?style=flat-square&labelColor=1C1C1F" alt="2+ years" /></a>
+  <a href="#apps"><img src="https://img.shields.io/badge/Store%20apps-6-C6F432?style=flat-square&labelColor=1C1C1F" alt="6 store apps" /></a>
+  <a href="#apps"><img src="https://img.shields.io/badge/Downloads-15K%2B-C6F432?style=flat-square&labelColor=1C1C1F" alt="15K+ downloads" /></a>
+</p>
 
 ---
 
@@ -45,22 +54,24 @@ I'm a **Flutter Developer** building production mobile apps for real-world busin
 
 ---
 
+<a name="tech"></a>
+
 ## 🛠️ Tech stack
 
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="#tech">
     <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,mongodb,mysql,sqlite,androidstudio,vscode,git,github,postman&perline=11" alt="Tech stack" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GetX-1C1C1F?style=flat-square" alt="GetX" />
-  <img src="https://img.shields.io/badge/Provider-1C1C1F?style=flat-square" alt="Provider" />
-  <img src="https://img.shields.io/badge/Dio-1C1C1F?style=flat-square" alt="Dio" />
-  <img src="https://img.shields.io/badge/REST%20APIs-1C1C1F?style=flat-square" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/WebSockets-1C1C1F?style=flat-square" alt="WebSockets" />
-  <img src="https://img.shields.io/badge/PL%2FSQL-1C1C1F?style=flat-square" alt="PL/SQL" />
-  <img src="https://img.shields.io/badge/Play%20Store%20%26%20App%20Store-1C1C1F?style=flat-square" alt="Store releases" />
+  <a href="#tech"><img src="https://img.shields.io/badge/GetX-1C1C1F?style=flat-square" alt="GetX" /></a>
+  <a href="#tech"><img src="https://img.shields.io/badge/Provider-1C1C1F?style=flat-square" alt="Provider" /></a>
+  <a href="#tech"><img src="https://img.shields.io/badge/Dio-1C1C1F?style=flat-square" alt="Dio" /></a>
+  <a href="#tech"><img src="https://img.shields.io/badge/REST%20APIs-1C1C1F?style=flat-square" alt="REST APIs" /></a>
+  <a href="#tech"><img src="https://img.shields.io/badge/WebSockets-1C1C1F?style=flat-square" alt="WebSockets" /></a>
+  <a href="#tech"><img src="https://img.shields.io/badge/PL%2FSQL-1C1C1F?style=flat-square" alt="PL/SQL" /></a>
+  <a href="#tech"><img src="https://img.shields.io/badge/Play%20Store%20%26%20App%20Store-1C1C1F?style=flat-square" alt="Store releases" /></a>
 </p>
 
 ---
@@ -95,6 +106,8 @@ I'm a **Flutter Developer** building production mobile apps for real-world busin
 
 ---
 
+<a name="experience"></a>
+
 ## 💼 Experience
 
 ```text
@@ -114,5 +127,7 @@ I'm a **Flutter Developer** building production mobile apps for real-world busin
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2E3D0C,40:16200A,100:0A0A0B" alt="" />
+  <a href="#top">
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:2E3D0C,40:16200A,100:0A0A0B" alt="Back to top" />
+  </a>
 </p>
