@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/eswaran-r-a85545235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:eswaranr1429@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0B?style=for-the-badge&logo=gmail&logoColor=C6F432" alt="Email" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.thereciprocalsolutions.silvertaxidriver"><img src="https://img.shields.io/badge/My%20apps-Google%20Play-0A0A0B?style=for-the-badge&logo=googleplay&logoColor=C6F432" alt="Google Play" /></a>
+  <a href="#apps"><img src="https://img.shields.io/badge/6%20apps%20on%20Google%20Play-0A0A0B?style=for-the-badge&logo=googleplay&logoColor=C6F432" alt="6 apps on Google Play" /></a>
 </p>
 
 <br />
@@ -64,6 +64,8 @@ I'm a **Flutter Developer** building production mobile apps for real-world busin
 </p>
 
 ---
+
+<a name="apps"></a>
 
 ## 📲 Apps in production
 
