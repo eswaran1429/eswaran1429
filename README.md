@@ -28,15 +28,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-2%2B%20years-C6F432?style=flat-square&labelColor=1C1C1F" alt="2+ years" />
   <img src="https://img.shields.io/badge/Store%20apps-6-C6F432?style=flat-square&labelColor=1C1C1F" alt="6 store apps" />
-  <img src="https://img.shields.io/badge/Downloads-15K%2B-C6F432?style=flat-square&labelColor=1C1C1F" alt="15K+ downloads" />
-  <img src="https://img.shields.io/badge/Now-The%20Reciprocal%20Solutions-C6F432?style=flat-square&labelColor=1C1C1F" alt="Currently at The Reciprocal Solutions" />
-</p>
+  <img src="https://img.shields.io/badge/Downloads-15K%2B-C6F432?style=flat-square&labelColor=1C1C1F" alt="15K+ downloads" /></p>
 
 ---
 
 ## 🚀 About me
 
-I'm a **Flutter Developer** at **[The Reciprocal Solutions](https://thereciprocalsolutions.com/)**, building production mobile apps for real-world business needs — taxi, insurance, matrimony and eCommerce.
+I'm a **Flutter Developer** building production mobile apps for real-world business needs — taxi, insurance, matrimony and eCommerce.
 
 - 📱 Shipped **6 apps** to the stores with **15K+ downloads** combined
 - ⚡ Real-time features: **sockets, push notifications, live location tracking**
@@ -98,7 +96,7 @@ I'm a **Flutter Developer** at **[The Reciprocal Solutions](https://thereciproca
 ## 💼 Experience
 
 ```text
-▸ Flutter Developer ............ The Reciprocal Solutions   May 2026 — Present
+▸ Flutter Developer ............ Current role               May 2026 — Present
 ▸ Flutter Developer ............ Younder Bots               Sep 2025 — Jan 2026
 ▸ Freelance Flutter Developer .. Self-employed              Jan 2025 — May 2025
 ▸ Associate Engineer ........... Azentio Software           Feb 2023 — Sep 2024
